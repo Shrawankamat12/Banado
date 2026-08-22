@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — BANADO</title>
+<meta name="description" content="Web development, mobile app development, QR digital menus and video editing — BANADO's four core services, with transparent starting prices.">
+<meta property="og:title" content="Services — BANADO">
+<meta property="og:description" content="Web development, mobile apps, QR digital menus and video editing — four services, done right.">
+<meta property="og:image" content="assets/logo.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .service-block{ border:1px solid var(--line); border-radius:18px; padding:40px; margin-bottom:22px; background:linear-gradient(180deg, var(--card), var(--card-2)); }
+  .service-block-head{ display:flex; justify-content:space-between; align-items:flex-start; gap:24px; flex-wrap:wrap; margin-bottom:26px; }
+  .service-num{ font-family:var(--font-display); color:var(--blue-glow); font-size:.85rem; letter-spacing:.1em; }
+  .service-price-badge{ font-family:var(--font-display); text-align:right; }
+  .service-price-badge .price-from{ display:block; }
+  .service-price-badge .price-amount{ font-size:1.5rem; }
+  .service-list{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px 26px; margin-top:20px; }
+  .service-list li{ padding:9px 0; border-top:1px solid var(--line); font-size:.94rem; color:var(--silver); display:flex; gap:10px; align-items:baseline; }
+  .service-list li::before{ content:''; width:6px; height:6px; background:var(--blue-glow); border-radius:1px; transform:rotate(45deg); flex-shrink:0; margin-top:2px; }
+  @media (max-width:760px){ .service-list{ grid-template-columns:1fr 1fr; } .service-block{ padding:26px; } .service-block-head{ flex-direction:column; } .service-price-badge{ text-align:left; } }
+  @media (max-width:480px){ .service-list{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a href="index.html" class="nav-logo"><img src="assets/logo.png" alt="BANADO logo"><span>BANADO</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta"><span>Let's Talk →</span></a>
+      <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" aria-hidden="true">
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a>
+  <a href="about.html">About</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-block"><span>Start a Project</span></a>
+</div>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / Services</div>
+    <span class="eyebrow">What We Do</span>
+    <h1 class="h-xl">Four Services.<br>Done Right.</h1>
+    <p class="lead">No sprawling menu of services — just the four things businesses actually need to build a digital presence: websites, mobile apps, QR digital menus and video content.</p>
+  </div>
+</header>
+
+<section class="section-tight" id="service-blocks">
+  <div class="wrap">
+
+    <div class="service-block reveal">
+      <div class="service-block-head">
+        <div>
+          <span class="service-num">SERVICE 01</span>
+          <h2 class="h-md" style="margin-top:8px;">Web Development</h2>
+          <p class="muted" style="margin-top:10px; max-width:520px;">Fast, modern and responsive websites — including e-commerce — designed around your business.</p>
+        </div>
+        <div class="service-price-badge">
+          <span class="price-from muted">Starting from</span>
+          <span class="price-amount">₹9,999</span>
+        </div>
+      </div>
+      <ul class="service-list">
+        <li>Business Websites</li><li>E-Commerce Websites</li><li>Custom Web Applications</li>
+        <li>Landing Pages</li><li>Responsive Websites</li><li>API Integration</li>
+      </ul>
+      <div style="margin-top:26px;"><a href="contact.html?service=Web%20Development" class="btn btn-primary btn-sm"><span>Get a Quote →</span></a></div>
+    </div>
+
+    <div class="service-block reveal">
+      <div class="service-block-head">
+        <div>
+          <span class="service-num">SERVICE 02</span>
+          <h2 class="h-md" style="margin-top:8px;">Mobile App Development</h2>
+          <p class="muted" style="margin-top:10px; max-width:520px;">Android, iOS and cross-platform apps built around real business workflows.</p>
+        </div>
+        <div class="service-price-badge">
+          <span class="price-from muted">Starting from</span>
+          <span class="price-amount">₹29,999</span>
+        </div>
+      </div>
+      <ul class="service-list">
+        <li>Android Apps</li><li>iOS Apps</li><li>Cross-Platform Apps</li>
+        <li>Business Apps</li><li>Custom Mobile Solutions</li><li>API Integration</li>
+      </ul>
+      <div style="margin-top:26px;"><a href="contact.html?service=Mobile%20App%20Development" class="btn btn-primary btn-sm"><span>Get a Quote →</span></a></div>
+    </div>
+
+    <div class="service-block reveal">
+      <div class="service-block-head">
+        <div>
+          <span class="service-num">SERVICE 03</span>
+          <h2 class="h-md" style="margin-top:8px;">QR Digital Menu</h2>
+          <p class="muted" style="margin-top:10px; max-width:520px;">One scan for your entire menu or catalogue — easy to update, no reprinting.</p>
+        </div>
+        <div class="service-price-badge">
+          <span class="price-from muted">Starting from</span>
+          <span class="price-amount">₹2,999</span>
+        </div>
+      </div>
+      <ul class="service-list">
+        <li>Restaurant QR Menu</li><li>Café QR Menu</li><li>Digital Catalogue</li>
+        <li>Product / Menu Management</li><li>Mobile-Friendly Menu</li><li>Easy QR Access</li>
+      </ul>
+      <div style="margin-top:26px;"><a href="contact.html?service=QR%20Digital%20Menu" class="btn btn-primary btn-sm"><span>Get a Quote →</span></a></div>
+    </div>
+
+    <div class="service-block reveal">
+      <div class="service-block-head">
+        <div>
+          <span class="service-num">SERVICE 04</span>
+          <h2 class="h-md" style="margin-top:8px;">Video Editing</h2>
+          <p class="muted" style="margin-top:10px; max-width:520px;">Reels, promos and business videos, cut for how people actually watch.</p>
+        </div>
+        <div class="service-price-badge">
+          <span class="price-from muted">Starting from</span>
+          <span class="price-amount">₹1,499</span>
+        </div>
+      </div>
+      <ul class="service-list">
+        <li>Reels &amp; Shorts</li><li>Promotional Videos</li><li>Business Videos</li>
+        <li>Social Media Content</li><li>Product Videos</li><li>Basic Motion Graphics</li>
+      </ul>
+      <div style="margin-top:26px;"><a href="contact.html?service=Video%20Editing" class="btn btn-primary btn-sm"><span>Get a Quote →</span></a></div>
+    </div>
+
+    <p class="price-note">Final pricing depends on project requirements and features.</p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg-2);">
+  <div class="wrap">
+    <div class="cta-banner reveal">
+      <h2 class="h-lg">Not sure which service you need?</h2>
+      <p class="lead" style="margin-top:14px;">Tell us what you're building and we'll recommend the right approach.</p>
+      <div style="margin-top:30px;"><a href="contact.html" class="btn btn-primary"><span>Start a Project →</span></a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><img src="assets/logo.png" alt="BANADO logo"><span>BANADO</span></div>
+        <p class="footer-tag">We build digital experiences<br>that help businesses grow.</p>
+        <p class="muted">Websites, mobile apps, QR digital menus and video content for growing businesses.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <div data-footer-services></div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="#" class="call-cta"><span data-phone-text>Call</span></a>
+        <a href="#" class="call-cta-2"><span data-phone-text-2>Call</span></a>
+        <a href="#" class="email-cta"><span data-email-text>Email</span></a>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> BANADO. All Rights Reserved.</span>
+      <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Refund Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float wa-cta" aria-label="Chat on WhatsApp" data-wa-text="Hello BANADO, I'd like to know more about your services.">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.86-1.87-4.35-2.94-6.99-2.94zm0 18.1a8.2 8.2 0 01-4.18-1.14l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.35c0-4.53 3.69-8.22 8.23-8.22 2.2 0 4.26.86 5.82 2.42a8.17 8.17 0 012.41 5.81c0 4.53-3.69 8.19-8.23 8.19zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+</a>
+
+<script src="assets/site-config.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>
